@@ -4,7 +4,7 @@ Android 排班管理工具，包名 `com.dayroster.app`，用于班组的白班�
 
 ## 版本
 
-- **v2.46**（versionCode 48）
+- **v2.46**（versionCode 49）
 - 发布时间：2027-01-02
 
 ## 安装
